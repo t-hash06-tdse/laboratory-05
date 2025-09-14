@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class AppController {
 
-    private static final String template = "Hello, %s!";
+    private static final String template = "Hello from the Tomas Panqueva's docker deployment, %s!";
 
     @GetMapping("/greeting")
     public String greeting(@RequestParam(value = "name", defaultValue = "World") String name) {
